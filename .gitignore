@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.output/
+.vercel/
+.nitro/
+
+# platform runtime state / caches
+.grok/
+.node_modules.lock
+
+# generated QA artifacts
+screenshots/
+
+# env & secrets — platform injects these at deploy; never commit
+.env
+.env.*
+
+# logs
+*.log
