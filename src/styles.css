@@ -581,6 +581,64 @@
   to   { transform: translateX(360%); }
 }
 
+/* ---- Branded 404 ---- */
+
+.notfound {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  background:
+    radial-gradient(56rem 38rem at 50% 40%, color-mix(in srgb, var(--color-gpu) 7%, transparent), transparent 62%),
+    var(--color-bg);
+  color: var(--color-fg);
+}
+
+.notfound-code {
+  font-family: var(--font-serif);
+  font-size: clamp(4.5rem, 18vw, 9rem);
+  font-weight: 640;
+  line-height: 0.9;
+  color: color-mix(in srgb, var(--color-fg) 22%, transparent);
+}
+
+.notfound-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 4vw, 1.9rem);
+  font-weight: 560;
+  letter-spacing: -0.01em;
+}
+
+.notfound-alt {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
+.notfound-home {
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--color-gpu) 45%, transparent);
+  color: var(--color-gpu);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.notfound-home:hover {
+  background: color-mix(in srgb, var(--color-gpu) 12%, transparent);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .exhibit { scroll-behavior: auto; }
   .loader-rig { animation: none; transform: rotateX(-26deg) rotateY(38deg); }
